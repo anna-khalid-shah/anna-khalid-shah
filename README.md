@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a18cd1,100:fbc2eb&height=200&section=header&text=YOUR%20NAME&fontSize=50&fontColor=ffffff" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a18cd1,100:fbc2eb&height=200&section=header&text=Anna%20Shah&fontSize=50&fontColor=ffffff" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=A18CD1&center=true&width=500&lines=Data+Science+Student;Turning+data+into+stories;Always+learning" />
 
