@@ -1,16 +1,21 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**anna-khalid-shah/anna-khalid-shah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a18cd1,100:fbc2eb&height=200&section=header&text=YOUR%20NAME&fontSize=50&fontColor=ffffff" />
 
-Here are some ideas to get you started:
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=A18CD1&center=true&width=500&lines=Data+Science+Student;Turning+data+into+stories;Always+learning" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+### 🌸 About me
+- 📊 Studying data science
+- 🌱 Currently learning: TOPICS
+- 🔭 Working on: PROJECT
+- 📫 Reach me: EMAIL OR LINKEDIN
+
+### 🛠️ Tools
+<img src="https://skillicons.dev/icons?i=py,mysql,git,github,vscode,sklearn,tensorflow" />
+
+### ✨ Projects
+| Project | What I found | Tools |
+|---|---|---|
+| [NAME](LINK) | ONE-LINE RESULT | Python, pandas |
